@@ -1,0 +1,16 @@
+# modernpeople.one
+
+> Modern People: een open plan en een paar gewoontes voor mensen die meer tijd, meer vakmanschap en minder papier willen. Begonnen door Piet Baudoin. Alles onder MIT-licentie, vrij te kopiëren, veranderen en forken.
+
+## Pagina's en ruwe Markdown
+- Overzicht: https://modernpeople.one/
+- Manifest in tien minuten: https://modernpeople.one/tien-minuten (ruw: https://modernpeople.one/tien-minuten.md)
+- Het Grote Manifest van Modern People: https://modernpeople.one/manifest (ruw: https://modernpeople.one/manifest.md)
+- Het Grote Omvormingsplan van Modern People en Substrate: https://modernpeople.one/plan (ruw: https://modernpeople.one/plan.md)
+- Een vrije tafel openen (A4): https://modernpeople.one/tafel (ruw: https://modernpeople.one/tafel.md)
+- Piet Baudoin (Waarde, Stilte, Gat): https://modernpeople.one/piet (ruw: https://modernpeople.one/piet.md)
+- Aantekeningen en privacy (Kaartproef): https://modernpeople.one/aantekeningen (ruw: https://modernpeople.one/aantekeningen.md)
+
+## Open broncode
+- Website (MIT): https://github.com/pietbaudoinsarvi-pixel/modernpeople-site
+- Substrate (MIT, stille economische bodem in Rust): https://github.com/pietbaudoinsarvi-pixel/substrate
