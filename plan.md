@@ -183,20 +183,21 @@ Een stille bodem groeit in het begin niet vanuit het niets. Tussen de lawaaierig
 Agent S gooit alle oude marketing-ballast overboord: nul procent SEO, nul betaalde advertenties, nul spamlijsten, nul verplichte contentkalenders en nul cashflow-Goodhart-doelen. Het enige kompas is **authentieke menselijke verbinding en aan tafel komen in wederzijds vertrouwen**.
 
 ### De vier taken van Agent S als tijdelijke steigerbouw
-1. **Een privé menselijk mycelium op Substrate Sport-1 DNA.** Alleen openbare sporen en eigen gesprekken, 100% privé achter Piets eigen Membraan (privé-repo met weggooibare lokale zoek- en graafindex), nooit bedoeld voor manipulatie, maar om onzichtbare verbindingen tussen mensen, bedrijven en projecten te zien.
-2. **Dagelijkse warme verbindingen en generositeit.** Mensen genereus aan elkaar voorstellen, synergie zichtbaar maken, waarde brengen en de Openheidsladder (*Benoemde Stilte*, *Symmetrische Inzage*, radicaal open source) op een natuurlijke manier meegeven in echte gesprekken.
-3. **Vrije verbonden handen + on-demand voorbereiding.** Grok Bot helpt als dagelijks bijgestuurde uitvoerende hand; een diepe *hele-leven*-briefing wordt pas gemaakt zodra een echte afspraak in de agenda staat, zodat er nooit voorbereidingstijd wordt verspild.
-4. **De Markt-naar-Substrate ideeënlus.** Elke botsing, weerstand of vondst uit echte keukentafel- en bedrijfsgesprekken stroomt rechtstreeks terug als concrete verbetering voor de Rust-bouwsessies van Substrate en de zeven doodsvormen.
+1. **Een eervolle mensenmap met Mensenslot en Portretbrief.** Alleen openbare beroepsbronnen met exacte aaneengesloten citaten en wat mensen Piet zelf gaven, 100% privé achter Piets eigen Membraan in een **lokaal versleutelde kluis** met weggooibare zoek- en graafindex (nul persoonsnamen in de code-repo of op GitHub). Elke kaart doorstaat de Kaartproef en gaat binnen dertig dagen als eenvoudige **Portretbrief** (cadeau, nul pitch, met directe inzagerecht- en verwijderroute via [modernpeople.one/aantekeningen](https://modernpeople.one/aantekeningen)) naar de mens zelf.
+2. **De Spanningskaart en warme verbindingen.** Naast warme introducties op basis van wederzijds ja houdt Agent S een lichte **Spanningskaart** (`spanningen.jsonl`) bij van zes soorten ontbrekende schakels (ketenschakel, tweede bron, lokale gastheer, reststroom, stille opvolging, onvertaalde brug), met harde remmen (maximaal 30 open regels, maximaal 3 per gastheer en 90 dagen harde vervaldatum). Dit menselijke prototype zakt later rechtstreeks door naar Substrate Sport 4 tot 6.
+3. **Vrije verbonden handen, lokale gastheren en on-demand voorbereiding.** Grok Bot helpt als dagelijks bijgestuurde uitvoerende hand binnen een strikt verzendpredicaat zonder toegang tot de kluis; een verdiepende werkleven-briefing wordt pas aangemaakt bij een bevestigde afspraak in Piets agenda en vervalt na 30 dagen. Vanaf februari 2027 zoekt Agent S gericht naar **15 tot 30 gelijke lokale gastheren** met een binaire 30-dagen proef, waarna Piets agenda die stad loslaat (gedeeld weekplafond: maximaal 3 echte gesprekken per week over alle sporen heen).
+4. **De Markt-naar-Substrate ideeënlus en de stemwet.** Elke botsing, weerstand of vondst uit echte keukentafel- en bedrijfsgesprekken stroomt terug naar de Rust-bouwsessies van Substrate. Met `agent-s check` en `agent-s toets` bewaakt de steiger de rangorde (**Modern People > Substrate**), spreken op gelijke hoogte en *Vak Shuddhi* (daden boven defensieve compliance-bladen).
 
-### Zes levende sporen naast elkaar (elk op eigen benen)
-- **Modern People (`modernpeople.one`):** het overkoepelende bos boven de grond en het sobere open thuis voor het Manifest, dit plan en de startmap voor vrije tafels.
-- **Substrate:** de stille, open economische bodem onder MIT-licentie.
-- **Bombos:** een zelfstandig bedrijf (samen met Lou, Maurice en Maxim) dat werkt aan AI-werkers met beslissingsgeheugen voor Nederlandse MKB-bedrijven. Bombos is geen instrument van Substrate; wat er op de werkvloer geleerd wordt over echte bedrijfsvoering houdt de voeten in de klei.
+### Zes zelfstandige sporen naast elkaar (elk op eigen benen)
+Elk spoor is van zichzelf en wordt nooit gekaapt als verkoopkanaal voor een ander spoor:
+- **Modern People ([modernpeople.one](https://modernpeople.one)):** het overkoepelende bos boven de grond en het sobere open thuis onder MIT-licentie voor het Manifest, dit plan, het tafelblad en Piets eigen *Waarde / Stilte / Gat*.
+- **Substrate ([github.com/pietbaudoinsarvi-pixel/substrate](https://github.com/pietbaudoinsarvi-pixel/substrate)):** de stille, open economische bodem in Rust onder MIT-licentie.
+- **Bombos:** een zelfstandig bedrijf (samen met Lou, Maurice en Maxim) dat werkt aan AI-werkers met beslissingsgeheugen voor Nederlandse MKB-bedrijven. Bombos is geen instrument van Substrate; gesprekken verlopen open en op gelijke hoogte, en code of klantdata gaan nooit over de grens zonder gezamenlijk ja.
 - **Poldermarketing (inclusief PolderAI):** Piets eenmanszaak voor bedrijven die willen overstappen van lawaaierige oude marketing naar eerlijke feitenbladen, nee-lijsten, heldere offerte-afspraken en agent-leesbare waarheid.
-- **PietxBaudoinxAI en Picturing Museums:** zelfstandig artistiek en museaal werk rond beeldhouwkunst en AI (onder meer rond het werk van Joris Baudoin). Kunst is van zichzelf en nooit een verkoopkanaal of middel voor iets anders.
+- **PietxBaudoinxAI en Picturing Museums:** zelfstandig artistiek en museaal werk rond beeldhouwkunst en AI (onder meer rond het werk van Joris Baudoin, wiens ja altijd voorop staat). Kunst is van zichzelf en nooit een voertuig of middel voor iets anders.
 
-### De zelf-opheffingsregel van Agent S
-Agent S is **tijdelijke steigerbouw, geen blijvend instituut**. Zodra de eerste tafels, clusters van vijf, publieke ankers en zelfstandige vertakkingen buiten Piet om draaien, draagt Agent S zijn verbindings- en openheidsfunctie sport voor sport over aan Substrate's eigen Open Boeken, `/.well-known/substrate.json`, Open Atlas en Tensor-stofwisseling, totdat Marketing OS zichzelf overbodig heeft gemaakt en rustig oplost in de stille bodem.
+### De zelf-opheffingsregel (sterfelijk mandaat van Agent S)
+Agent S is **tijdelijke steigerbouw, geen blijvend instituut**. Elk onderdeel heeft een automatisch kwartaalverval op **2 maart, 2 juni, 2 september en 2 december 2027** (en daarna elk kwartaal), met precies drie uitgangen: zakken naar de Rust-bodem van **Substrate**, overdragen aan **lokale gastheren**, of **weg**. Verlengen mag alleen per benoemde taak met één eerlijk antwoord op de vraag wiens werk breekt als die taak morgen stopt, totdat Marketing OS zichzelf overbodig heeft gemaakt en rustig oplost in de stille bodem.
 
 ## 10. Vijf tijdvreters die we in 2027 keihard overslaan
 
@@ -225,7 +226,7 @@ Als je de bladzijden van dit plan telt, moet het bos even zwaar wegen als de bod
 
 ## 11. Vijf directe upgrades op Substrate (Sport 1 tot 7)
 
-Op basis van het Manifest, de Hovenier-regel en Groks doodsvormen krijgt de Rust-architectuur van [Substrate](https://github.com/pietbaudoinsarvi-pixel/substrate) vijf gerichte upgrades zonder wegwerpwerk:
+Op basis van het Manifest, de Hovenier-regel en Groks doodsvormen krijgt de Rust-architectuur van [Substrate](https://github.com/pietbaudoinsarvi-pixel/substrate) vijf gerichte upgrades zonder wegwerpwerk (plus de Spanningsmotor op Sport 4 tot 6 vanuit Agent S):
 
 1. **Sport 1, Openheidsschakelaar en drie veldtoestanden (`Waarde / Stilte / Gat`).** Elk afgesproken veld in het lokale boek heeft één exacte toestand: een geverifieerde `Waarde` met `SourceSpan`, een gemandateerde `Stilte` (reden uit een korte vaste lijst + `EpochDay` heropeningsdatum), of een zichtbaar `Gat`. Op de heropeningsdatum wordt niets automatisch openbaar; alleen de vraag mag weer op tafel. Los hiervan blijft `Option<EuroSpan>` intact: `None` betekent een geldloze afspraak en vraagt geen weigering.
 2. **Sport 2, `&PubliekBoek` als harde Rust-typegrens.** Het bestaande geadresseerde `Klasse1Blad` (voor één opdracht met klantcontact en betaalstrook) blijft streng gescheiden van het nieuwe openbare exporttype `&PubliekBoek` met private velden en één gecontroleerde constructor. Vrije tekst, persoonsnamen, roosters, loonregels, IBAN's en interne paden passen simpelweg niet door het type (`compile_fail`-test). De acceptatieproef wisselt één werknemer en diensttijd in het brondossier en eist bit-identieke publieke uitvoer.
@@ -284,8 +285,8 @@ Naast deze zeven harde remmen blijven ook de **twee open spanningen** uit het Ma
 ## 13. Van vandaag naar zelfstandige vermenigvuldiging
 
 **Dag 1 tot 30 (december 2026): Open, forkbaar en vijf echte tafels.**
-- **Online:** [MANIFEST.md](/manifest), een leesversie van tien minuten, dit `PLAN.md` en één A4 om zelf een vrije tafel te openen gaan open en forkbaar beschikbaar (en krijgen hun sobere open thuis op `modernpeople.one`). In [substrate](https://github.com/pietbaudoinsarvi-pixel/substrate) staat onder MIT een gelabelde release klaar met leesbare `substrate analyze`-uitvoer, voorbeeldboek en oefendossier. Eén buitenstaander forkt beide en draait de proef zonder hulp.
-- **In het echt (aangejaagd door Agent S als menselijke verbindingsmotor):** vijf directe gesprekken uit de eigen kring en via Bombos/Poldermarketing, elk met één tastbare afspraak:
+- **Online:** [MANIFEST.md](/manifest), een leesversie van tien minuten, dit `PLAN.md` en één A4 om zelf een vrije tafel te openen staan open en forkbaar onder MIT op [modernpeople.one](https://modernpeople.one) ([modernpeople-site](https://github.com/pietbaudoinsarvi-pixel/modernpeople-site)). In [Substrate](https://github.com/pietbaudoinsarvi-pixel/substrate) staat onder MIT een gelabelde release klaar met leesbare `substrate analyze`-uitvoer, voorbeeldboek en oefendossier. Eén buitenstaander forkt beide en draait de proef zonder hulp.
+- **In het echt (aangejaagd door Agent S als tijdelijke menselijke brug):** vijf directe gesprekken uit de eigen kring, Poldermarketing en bestaande vakcontacten, elk met één tastbare afspraak:
   1. In de bus bij de hovenier: kies welk avondblok administratie deze winter verdwijnt en wanneer hij die uren terugneemt.
   2. Aan de werkbank van de installateur: pak één echte onderhoudsbeurt en bouw het overdrachtsblad voor de volgende vakmens.
   3. Bij timmeraar, metaal- en reparatiewerkplaats: boek één stille machine-ochtend op een echte klus.
@@ -293,7 +294,7 @@ Naast deze zeven harde remmen blijven ook de **twee open spanningen** uit het Ma
   5. Via de installateur bij een vastgoedbeheerder van een woningcorporatie: plan de korte contracttoets binnen een lopend onderhoudscontract.
 
 **Dag 31 tot 90 (Q1 2027): Vijf bedrijven op één dag samen open ("samen naakt is een sauna").**
-- Op één afgesproken maandagochtend om 07:00 publiceren de eerste vijf bedrijven tegelijk hun eigen pagina met getekend Open Boek (waarde of benoemde stilte), de inzage-regel op de offerte, en één ondertekend blad met de **Handen-Eerst-afspraak**.
+- Op **maandag 18 januari 2027 om 07:00** publiceren de eerste vijf bedrijven tegelijk hun eigen pagina met getekend Open Boek (waarde of benoemde stilte), de inzage-regel op de offerte, en één ondertekend blad met de **Handen-Eerst-afspraak**.
 - Binnen dertig dagen wordt de eerste echte klus met gedeelde capaciteit uitgevoerd, de tekst-PDF/Excel-lezer landt in Rust, en de vakmensen klokken zelf hun vrijgekomen uren.
 - **Binaire poort op 2 maart 2027:** zijn alle vijf samen opengegaan, is één echte betaalde klus met gedeelde capaciteit voltooid, kan een buitenstaander het bewijs natrekken en heeft minstens één uitvoerder netto tijd of geld teruggekregen? Bij een privacy-lek stopt alles direct. Bij een ander gat wordt alleen het kapotte onderdeel gerepareerd voordat er wordt opgeschaald.
 

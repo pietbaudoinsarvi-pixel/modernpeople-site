@@ -24,40 +24,19 @@ NAV_ITEMS = [
     ("/aantekeningen", "Aantekeningen"),
 ]
 
-OLD_PROJECTS_BLOCK = """### Alle zes levende projecten als springplank in één tandem
-- **Modern People (`modernpeople.one`):** het overkoepelende bos boven de grond en het sobere open thuis voor het Manifest, dit plan en de startmap voor vrije tafels.
-- **Substrate:** de stille, open economische bodem.
-- **Bombos:** zit al midden in echte Nederlandse MKB-bedrijven (mail, boekhouding, workflows) en draagt via zijn eigen DNA het Sport-1 en Sport-2 werkbank- en overdrachtsdenken rechtstreeks de praktijk in.
-- **Poldermarketing (inclusief PolderAI):** loopt binnen bij groeiende bedrijven als AI-native partner en helpt hen stap voor stap over van lawaaierige oude marketing naar agent-leesbare waarheid, Benoemde Stilte en Open Boeken.
-- **PietxBaudoinxAI en Picturing Museums:** de artistieke, filosofische en museale dragers van Modern People die het culturele netwerk openen waar echte vriendschap en langdurig vertrouwen ontstaan."""
-
-NEW_PROJECTS_BLOCK = """### Zes levende sporen naast elkaar (elk op eigen benen)
-- **Modern People (`modernpeople.one`):** het overkoepelende bos boven de grond en het sobere open thuis voor het Manifest, dit plan en de startmap voor vrije tafels.
-- **Substrate:** de stille, open economische bodem onder MIT-licentie.
-- **Bombos:** een zelfstandig bedrijf (samen met Lou, Maurice en Maxim) dat werkt aan AI-werkers met beslissingsgeheugen voor Nederlandse MKB-bedrijven. Bombos is geen instrument van Substrate; wat er op de werkvloer geleerd wordt over echte bedrijfsvoering houdt de voeten in de klei.
-- **Poldermarketing (inclusief PolderAI):** Piets eenmanszaak voor bedrijven die willen overstappen van lawaaierige oude marketing naar eerlijke feitenbladen, nee-lijsten, heldere offerte-afspraken en agent-leesbare waarheid.
-- **PietxBaudoinxAI en Picturing Museums:** zelfstandig artistiek en museaal werk rond beeldhouwkunst en AI (onder meer rond het werk van Joris Baudoin). Kunst is van zichzelf en nooit een verkoopkanaal of middel voor iets anders."""
-
-
 def sync_sources() -> None:
-    """Kopieert MANIFEST.md en PLAN.md uit de bronrepo als die lokaal aanwezig is."""
+    """Kopieert MANIFEST.md en PLAN.md uit de bronrepo modern-people (enige bron van waarheid)."""
     manifest_src = SOURCE_REPO / "MANIFEST.md"
     if manifest_src.exists():
-        (SITE_DIR / "manifest.md").write_text(
-            manifest_src.read_text(encoding="utf-8"), encoding="utf-8"
-        )
+        manifest_text = manifest_src.read_text(encoding="utf-8")
+        assert "/home/piet/" not in manifest_text, "Lokaal pad gevonden in MANIFEST.md"
+        (SITE_DIR / "manifest.md").write_text(manifest_text, encoding="utf-8")
 
     plan_src = SOURCE_REPO / "PLAN.md"
     if plan_src.exists():
         text = plan_src.read_text(encoding="utf-8")
         text = text.replace("[MANIFEST.md](MANIFEST.md)", "[MANIFEST.md](/manifest)")
-        text = re.sub(
-            r"\[(Substrate|substrate)\]\([^)]*repos/substrate\)",
-            r"[\1](https://github.com/pietbaudoinsarvi-pixel/substrate)",
-            text,
-        )
-        if OLD_PROJECTS_BLOCK in text:
-            text = text.replace(OLD_PROJECTS_BLOCK, NEW_PROJECTS_BLOCK)
+        assert "/home/piet/" not in text, "Lokaal pad gevonden in PLAN.md"
         (SITE_DIR / "plan.md").write_text(text, encoding="utf-8")
 
 
